@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            500: '#6366f1',
+                        },
+                        secondary: {
+                            500: '#10b981',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+    <custom-navbar></custom-navbar>
+    <main class="container mx-auto px-4 py-12">
+        <!-- Hero Section -->
+        <section class="flex flex-col md:flex-row items-center justify-between gap-12 mb-24">
+            <div class="md:w-1/2">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Hi, I'm <span class="text-primary-500">Bhavna</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-semibold mb-6 text-secondary-500"> Web Developer</h2>
+                <p class="text-lg mb-8 text-gray-300">
+                    I craft immersive digital experiences with clean code and pixel-perfect designs. 
+                    Passionate about solving problems through technology</p>
+                <div class="flex gap-4">
+                    <a href="#contact" class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-lg transition">
+                        Contact Me 
+                    </a> <a href="#projects" class="border border-gray-700 hover:border-primary-500 text-gray-300 hover:text-primary-500 px-6 py-3 rounded-lg transition">
+                        View Work</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="w-64 h-64 md:w-80 md:h-80 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-full absolute -z-10 blur-xl opacity-30"></div>
+                    <img src="./Images/profile.jpg" alt="Profile"
+                      class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-4 border-gray-800">
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section id="about" class="mb-24">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="border-b-4 border-primary-500 pb-2">About Me</span></h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg mb-6 text-gray-300">
+                         I specialize in creating responsive, 
+                        user-friendly applications that deliver exceptional user experiences.</p>
+                    <p class="text-lg mb-6 text-gray-300">
+                        My journey in tech started with a curiosity about how things work, which evolved into 
+                        a passion for building digital solutions that make a difference.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">HTML</span>
+                         <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">CSS</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">JavaScript</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">React</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">Node.js</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">MongoDB</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">Python</span>
+                        <span class="bg-gray-800 text-primary-500 px-4 py-2 rounded-full">My SQL</span>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-xl font-semibold mb-6 text-secondary-500">My Skills</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Frontend Development</span>
+                                <!-- <span>95%</span> -->
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-primary-500 h-2.5 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>Backend Development</span>
+                                <!-- <span>85%</span> -->
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-primary-500 h-2.5 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-1">
+                                <span>UI/UX Design</span>
+                                <!-- <span>80%</span> -->
+                            </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-primary-500 h-2.5 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <!-- <div>
+                            <div class="flex justify-between mb-1">
+                                <span>DevOps</span>
+                                 <span>70%</span> -->
+                            <!-- </div>
+                            <div class="w-full bg-gray-700 rounded-full h-2.5">
+                                <div class="bg-primary-500 h-2.5 rounded-full" style="width: 70%"></div>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Certificates" class="mb-24">
+            <h2  class="text-3xl font-bold mb-12 text-center">
+            <span class="border-b-4 border-primary-500 pb-2"> Certificates </span>
+            </h2>
+          <h4> Internship</h4>
+            <span>Anudip Foundation </span>
+
+        </section>
+        <!-- Projects Section -->
+        <section id="projects" class="mb-24">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="border-b-4 border-primary-500 pb-2">My Projects</span>
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:shadow-primary-500/20 transition">
+                    <img src="http://static.photos/technology/640x360/1" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-300 mb-4">A full-featured online store with payment integration and inventory management.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">HTML</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">CSS</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">JavaScript</span>
+                        </div>
+                        <a href="#" class="text-secondary-500 hover:text-secondary-400 flex items-center gap-1">
+                            View Project <i data-feather="arrow-right" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:shadow-primary-500/20 transition">
+                    <img src="http://static.photos/technology/640x360/2" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Task Management App</h3>
+                        <p class="text-gray-300 mb-4">A productivity app for teams to collaborate and manage projects efficiently.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded"> HTML</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">CSS</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">JavaScript</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">React.js</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">Node.js</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">MongoDB</span>                        </div>
+                        <a href="#" class="text-secondary-500 hover:text-secondary-400 flex items-center gap-1">
+                            View Project <i data-feather="arrow-right" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden hover:shadow-lg hover:shadow-primary-500/20 transition">
+                    <img src="http://static.photos/technology/640x360/3" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Health Tracker</h3>
+                        <p class="text-gray-300 mb-4">A mobile-first application for tracking fitness goals and nutrition.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">HTML</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">CSS</span>
+                            <span class="text-xs bg-gray-700 text-primary-500 px-2 py-1 rounded">JavaScript</span>
+                        </div>
+                        <a href="#" class="text-secondary-500 hover:text-secondary-400 flex items-center gap-1">
+                            View Project <i data-feather="arrow-right" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="mb-24">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                <span class="border-b-4 border-primary-500 pb-2">Get In Touch</span></h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-secondary-500">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-800 p-3 rounded-full">
+                                <i data-feather="mail" class="text-primary-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400">Email</p>
+                                <p>bhavnakhaddeo135@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-800 p-3 rounded-full">
+                                <i data-feather="phone" class="text-primary-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400">Phone</p>
+                                <p> 9301946058 </p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="bg-gray-800 p-3 rounded-full">
+                                <i data-feather="map-pin" class="text-primary-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400">Location</p>
+                                <p>Indore</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="text-lg font-semibold mb-4">Follow Me</h4>
+                        <div class="flex gap-4">
+                            <a href="#" class="bg-gray-800 hover:bg-primary-500 p-3 rounded-full transition">
+                                <i data-feather="github" class="text-gray-300 hover:text-white"></i></a>
+                            <a href="#" class="bg-gray-800 hover:bg-primary-500 p-3 rounded-full transition">
+                                <i data-feather="twitter" class="text-gray-300 hover:text-white"></i></a>
+                            <a href="#" class="bg-gray-800 hover:bg-primary-500 p-3 rounded-full transition">
+                                <i data-feather="linkedin" class="text-gray-300 hover:text-white"></i></a>
+                            <a href="#" class="bg-gray-800 hover:bg-primary-500 p-3 rounded-full transition">
+                                <i data-feather="instagram" class="text-gray-300 hover:text-white"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-xl">
+                    <h3 class="text-xl font-semibold mb-6 text-secondary-500">Send Me a Message</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-2">Name</label>
+                            <input type="text" id="name" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2">Email</label>
+                            <input type="email" id="email" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-lg transition w-full">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <custom-footer></custom-footer>
+    <!-- <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script> -->
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
